@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Magnus Pladsen&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 102, Total Commits  (last year) : 2370, Total PRs: 292, Total Issues: 217, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 103, Total Commits  (last year) : 2415, Total PRs: 292, Total Issues: 218, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 58.43504365814019;
+        stroke-dashoffset: 58.24665040140297;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >102</text>
+      >103</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >217</text>
+      >218</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
