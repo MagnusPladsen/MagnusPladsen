@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="189.17"
+          width="189.18"
           height="8"
           fill="#3178c6"
         />
@@ -146,7 +146,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="189.17"
+          x="189.18"
           y="0"
           width="23.49"
           height="8"
@@ -156,7 +156,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="212.66"
+          x="212.67000000000002"
           y="0"
           width="10.2"
           height="8"
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="222.85999999999999"
+          x="222.87"
           y="0"
-          width="16.83"
+          width="16.82"
           height="8"
           fill="#f1e05a"
         />
@@ -208,7 +208,7 @@
           data-testid="lang-progress"
           x="246.23"
           y="0"
-          width="13.78"
+          width="13.77"
           height="8"
           fill="#336790"
         />
@@ -226,7 +226,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#F05138" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Swift 9.40%
+        Swift 9.39%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
